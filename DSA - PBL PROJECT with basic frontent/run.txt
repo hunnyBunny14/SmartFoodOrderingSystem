@@ -1,0 +1,6 @@
+backed>run node server.js
+backed>run {
+    gcc main.c -o backend.exe
+    .\backend.exe
+}
+frontend> run npm run dev
